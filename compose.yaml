@@ -2,7 +2,8 @@ name: my-feynman
 
 services:
   my-feynman:
-    image: docker.io/library/alpine:3.25.1
+    image: my-feynman:latest
+    build: .
     container_name: my-feynman
     working_dir: /my-feynman
     volumes:

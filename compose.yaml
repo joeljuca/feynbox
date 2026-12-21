@@ -1,0 +1,15 @@
+name: my-feynman
+
+services:
+  my-feynman:
+    image: docker.io/library/alpine:3.25.1
+    container_name: my-feynman
+    working_dir: /my-feynman
+    volumes:
+      - .:/my-feynman
+    stdin_open: true
+    tty: true
+    # Podman's catatonit as PID 1 for signal forwarding + zombie reaping
+    init: true
+    # main process; `up` attaches the terminal to it
+    command: sh

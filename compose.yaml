@@ -9,6 +9,7 @@ services:
     volumes:
       - .:/my-feynman
     stdin_open: true
+    env_file: .env
     tty: true
     # Podman's catatonit as PID 1 for signal forwarding + zombie reaping
     init: true

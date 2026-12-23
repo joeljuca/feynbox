@@ -24,6 +24,14 @@ Re-run the build to pick up the latest `pi`/`feynman` versions or
 base-image updates. Anything not baked into the image can still be
 installed ad hoc with `apk add` inside the container.
 
+### Credentials
+
+Set credentials, API keys, etc., in `.env`. Avoid storing raw API keys directly in the file. Instead, use a secret manager to load them at runtime, and set the container .env as:
+
+```
+MY_API_KEY=${MY_API_KEY}
+```
+
 ## Usage
 
 Start the container and get a terminal attached right away:

@@ -1,13 +1,13 @@
-name: my-feynman
+name: feynbox
 
 services:
-  my-feynman:
-    image: my-feynman:latest
+  feynbox:
+    image: feynbox:latest
     build: .
-    container_name: my-feynman
-    working_dir: /my-feynman
+    container_name: feynbox
+    working_dir: /feynbox
     volumes:
-      - .:/my-feynman
+      - .:/feynbox
     stdin_open: true
     env_file: .env
     tty: true

@@ -1,7 +1,7 @@
-# my-feynman
+# feynbox
 
 Alpine dev container for feynman, run with Podman Compose. The repo is
-mounted at `/my-feynman`, and a shell is one command away.
+mounted at `/feynbox`, and a shell is one command away.
 
 ## Setup
 
@@ -47,7 +47,7 @@ Keep the container running in the background and open shells in it:
 
 ```bash
 podman-compose up -d
-podman exec -it my-feynman sh
+podman exec -it feynbox sh
 ```
 
 Stop and remove everything (container and network):
@@ -63,7 +63,7 @@ podman-compose down
 - Tools installed with `apk add` live in the container's writable
   layer: they survive `exec` sessions but are lost when the container
   is recreated (`down` + `up`, image or config change). To keep them,
-  commit the container (`podman commit my-feynman <image>`) and point
+  commit the container (`podman commit feynbox <image>`) and point
   `image:` at it, or add a Dockerfile at that point.
 - `compose.yaml` sets `stdin_open`/`tty` (so `up` gets a real TTY),
   `init: true` (catatonit as PID 1 for signal forwarding and zombie

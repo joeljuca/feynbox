@@ -68,6 +68,9 @@ podman-compose down
 - `compose.yaml` sets `stdin_open`/`tty` (so `up` gets a real TTY),
   `init: true` (catatonit as PID 1 for signal forwarding and zombie
   reaping), and `command: sh` (the process the terminal attaches to).
+- `~/.feynman` and `~/.pi` are mounted read-write at `/root`, so
+  feynman's settings/sessions and the bundled pi's auth storage are
+  shared with the host instead of starting fresh in the container.
 
 ## License
 

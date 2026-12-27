@@ -8,6 +8,9 @@ services:
     working_dir: /feynbox
     volumes:
       - .:/feynbox
+      # feynman + bundled pi state: settings, auth, sessions, prompts
+      - ~/.feynman:/root/.feynman
+      - ~/.pi:/root/.pi
     stdin_open: true
     env_file: .env
     tty: true
